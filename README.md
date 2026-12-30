@@ -8,7 +8,7 @@ This project is used to manage student records.
 - Update student information
 - Delete student records
 - View student details
-
+- User login functionality
 ## Technology Used
 - HTML
 - CSS
